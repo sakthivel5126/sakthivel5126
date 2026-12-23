@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="860" viewBox="0 0 1020 860" role="img" aria-labelledby="title description">
+<title id="title">My technology universe</title>
+<desc id="description">24 technologies on four animated orbits, including programming languages, web frameworks, databases, development tools and AI coding assistants.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101D32"/><stop offset=".58" stop-color="#0A101C"/><stop offset="1" stop-color="#181126"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#38BDF8" stop-opacity=".19"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+<linearGradient id="orbit" x1="0" y1=".2" x2="1" y2=".8"><stop stop-color="#38BDF8" stop-opacity=".75"/><stop offset=".5" stop-color="#8294CE" stop-opacity=".5"/><stop offset="1" stop-color="#A78BFA" stop-opacity=".8"/></linearGradient>
+<linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#7344C5"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#97B3DF" opacity=".08"/></pattern>
+<filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect x="1" y="1" width="1018" height="858" rx="25" fill="url(#bg)" stroke="#52638D" stroke-width="2"/>
+<rect x="2" y="2" width="1016" height="856" rx="24" fill="url(#dots)"/>
+<ellipse cx="510" cy="470" rx="456" ry="360" fill="url(#glow)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="33" y="48" fill="#95B5FF" font-family="monospace" font-size="13" letter-spacing="2">TECHNOLOGY STACK</text>
+<text x="32" y="89" fill="#F8FAFC" font-size="31" font-weight="700">My technology universe</text>
+<text x="987" y="49" text-anchor="end" fill="#AEBBCB" font-family="monospace" font-size="13">24 TOOLS &#183; 4 ORBITS</text>
+<text x="987" y="86" text-anchor="end" fill="#9DAFC8" font-size="14">Languages &#183; Web &#183; Data &amp; tools &#183; AI assistants</text>
+</g>
+<g fill="none" stroke="url(#orbit)" stroke-width="1.5">
+<ellipse cx="510" cy="470" rx="145" ry="94"/>
+<ellipse cx="510" cy="470" rx="238" ry="175"/>
+<ellipse cx="510" cy="470" rx="332" ry="255"/>
+<ellipse cx="510" cy="470" rx="423" ry="335"/>
+</g>
+<g transform="translate(510 470)" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<circle r="57" fill="#4E5BEE" opacity=".3" filter="url(#shadow)"/>
+<circle r="48" fill="url(#core)" stroke="#BDCBFF" stroke-width="1.6"/>
+<circle r="53" fill="none" stroke="#A29CFF" stroke-width="1" opacity=".45" stroke-dasharray="3 5"/>
+<text y="-4" fill="#FFFFFF" font-size="17" font-weight="750">FULL</text>
+<text y="15" fill="#FFFFFF" font-size="17" font-weight="750">STACK</text>
+<text y="30" fill="#DCEBFF" font-family="monospace" font-size="9" letter-spacing="2">CORE</text>
+</g>
+<g transform="translate(510 376)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="42s" repeatCount="indefinite" path="M0 0 A 145 94 0 0 1 0 188 A 145 94 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#FBBF24" stroke-width="1.4"/><circle r="17" fill="#FBBF24" opacity=".13"/>
+  <text y="4.5" fill="#FBBF24" font-size="13" font-weight="750">J</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Java</text>
+</g>
+<g transform="translate(655 470)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="42s" repeatCount="indefinite" path="M0 0 A 145 94 0 0 1 -290 0 A 145 94 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#60A5FA" stroke-width="1.4"/><circle r="17" fill="#60A5FA" opacity=".13"/>
+  <text y="4.5" fill="#60A5FA" font-size="13" font-weight="750">Py</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Python</text>
+</g>
+<g transform="translate(510 564)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="42s" repeatCount="indefinite" path="M0 0 A 145 94 0 0 1 0 -188 A 145 94 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#FDE047" stroke-width="1.4"/><circle r="17" fill="#FDE047" opacity=".13"/>
+  <text y="4.5" fill="#FDE047" font-size="13" font-weight="750">JS</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">JavaScript</text>
+</g>
+<g transform="translate(365 470)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="42s" repeatCount="indefinite" path="M0 0 A 145 94 0 0 1 290 0 A 145 94 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#93C5FD" stroke-width="1.4"/><circle r="17" fill="#93C5FD" opacity=".13"/>
+  <text y="4.5" fill="#93C5FD" font-size="13" font-weight="750">C</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">C</text>
+</g>
+<g transform="translate(610.5831 311.3961)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 238 175 0 0 0 -201.1662 317.2078 A 238 175 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#67E8F9" stroke-width="1.4"/><circle r="17" fill="#67E8F9" opacity=".13"/>
+  <text y="4.5" fill="#67E8F9" font-size="13" font-weight="750">⚛</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">React</text>
+</g>
+<g transform="translate(733.6468 410.1465)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 238 175 0 0 0 -447.2936 119.707 A 238 175 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#86EFAC" stroke-width="1.4"/><circle r="17" fill="#86EFAC" opacity=".13"/>
+  <text y="4.5" fill="#86EFAC" font-size="13" font-weight="750">N</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Node.js</text>
+</g>
+<g transform="translate(725.7013 543.9582)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 238 175 0 0 0 -431.4026 -147.9164 A 238 175 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#E2E8F0" stroke-width="1.4"/><circle r="17" fill="#E2E8F0" opacity=".13"/>
+  <text y="4.5" fill="#E2E8F0" font-size="13" font-weight="750">EX</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Express</text>
+</g>
+<g transform="translate(591.4008 634.4462)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 238 175 0 0 0 -162.8016 -328.8924 A 238 175 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#7DD3FC" stroke-width="1.4"/><circle r="17" fill="#7DD3FC" opacity=".13"/>
+  <text y="4.5" fill="#7DD3FC" font-size="13" font-weight="750">SF</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Salesforce</text>
+</g>
+<g transform="translate(409.4169 628.6039)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 238 175 0 0 0 201.1662 -317.2078 A 238 175 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#C4B5FD" stroke-width="1.4"/><circle r="17" fill="#C4B5FD" opacity=".13"/>
+  <text y="4.5" fill="#C4B5FD" font-size="11" font-weight="750">{ }</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">REST APIs</text>
+</g>
+<g transform="translate(286.3532 529.8535)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 238 175 0 0 0 447.2936 -119.707 A 238 175 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#FDA4AF" stroke-width="1.4"/><circle r="17" fill="#FDA4AF" opacity=".13"/>
+  <text y="4.5" fill="#FDA4AF" font-size="11" font-weight="750">&lt;/&gt;</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">HTML / CSS</text>
+</g>
+<g transform="translate(294.2987 396.0418)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 238 175 0 0 0 431.4026 147.9164 A 238 175 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#22D3EE" stroke-width="1.4"/><circle r="17" fill="#22D3EE" opacity=".13"/>
+  <text y="4.5" fill="#22D3EE" font-size="13" font-weight="750">TW</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Tailwind CSS</text>
+</g>
+<g transform="translate(428.5992 305.5538)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 238 175 0 0 0 162.8016 328.8924 A 238 175 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#C4B5FD" stroke-width="1.4"/><circle r="17" fill="#C4B5FD" opacity=".13"/>
+  <text y="4.5" fill="#C4B5FD" font-size="13" font-weight="750">B</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Bootstrap</text>
+</g>
+<g transform="translate(556.2055 217.4816)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 332 255 0 0 1 -92.411 505.0368 A 332 255 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#FBBF24" stroke-width="1.4"/><circle r="17" fill="#FBBF24" opacity=".13"/>
+  <text y="4.5" fill="#FBBF24" font-size="11" font-weight="750">SQL</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">MySQL</text>
+</g>
+<g transform="translate(795.8506 340.3039)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 332 255 0 0 1 -571.7012 259.3922 A 332 255 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#93C5FD" stroke-width="1.4"/><circle r="17" fill="#93C5FD" opacity=".13"/>
+  <text y="4.5" fill="#93C5FD" font-size="13" font-weight="750">PG</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">PostgreSQL</text>
+</g>
+<g transform="translate(820.2444 560.79)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 332 255 0 0 1 -620.4888 -181.58 A 332 255 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#86EFAC" stroke-width="1.4"/><circle r="17" fill="#86EFAC" opacity=".13"/>
+  <text y="4.5" fill="#86EFAC" font-size="13" font-weight="750">M</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">MongoDB</text>
+</g>
+<g transform="translate(611.0178 712.9093)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 332 255 0 0 1 -202.0356 -485.8186 A 332 255 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#FB923C" stroke-width="1.4"/><circle r="17" fill="#FB923C" opacity=".13"/>
+  <text y="4.5" fill="#FB923C" font-size="11" font-weight="750">Git</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Git</text>
+</g>
+<g transform="translate(325.7228 682.113)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 332 255 0 0 1 368.5544 -424.226 A 332 255 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#E2E8F0" stroke-width="1.4"/><circle r="17" fill="#E2E8F0" opacity=".13"/>
+  <text y="4.5" fill="#E2E8F0" font-size="13" font-weight="750">GH</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">GitHub</text>
+</g>
+<g transform="translate(179.1922 491.5913)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 332 255 0 0 1 661.6156 -43.1826 A 332 255 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#7DD3FC" stroke-width="1.4"/><circle r="17" fill="#7DD3FC" opacity=".13"/>
+  <text y="4.5" fill="#7DD3FC" font-size="13" font-weight="750">VS</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">VS Code</text>
+</g>
+<g transform="translate(281.7667 284.8109)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 332 255 0 0 1 456.4666 370.3782 A 332 255 0 0 1 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#F0ABFC" stroke-width="1.4"/><circle r="17" fill="#F0ABFC" opacity=".13"/>
+  <text y="4.5" fill="#F0ABFC" font-size="13" font-weight="750">F</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Figma</text>
+</g>
+<g transform="translate(809.1062 233.1192)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="104s" repeatCount="indefinite" path="M0 0 A 423 335 0 0 0 -598.2124 473.7616 A 423 335 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#A5B4FC" stroke-width="1.4"/><circle r="17" fill="#A5B4FC" opacity=".13"/>
+  <text y="4.5" fill="#A5B4FC" font-size="13" font-weight="750">CX</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Codex</text>
+</g>
+<g transform="translate(886.8958 622.0868)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="104s" repeatCount="indefinite" path="M0 0 A 423 335 0 0 0 -753.7916 -304.1736 A 423 335 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#FDBA74" stroke-width="1.4"/><circle r="17" fill="#FDBA74" opacity=".13"/>
+  <text y="4.5" fill="#FDBA74" font-size="13" font-weight="750">CL</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Claude Code</text>
+</g>
+<g transform="translate(443.8282 800.8756)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="104s" repeatCount="indefinite" path="M0 0 A 423 335 0 0 0 132.3436 -661.7512 A 423 335 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#E2E8F0" stroke-width="1.4"/><circle r="17" fill="#E2E8F0" opacity=".13"/>
+  <text y="4.5" fill="#E2E8F0" font-size="13" font-weight="750">CU</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Cursor</text>
+</g>
+<g transform="translate(92.2078 522.4055)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="104s" repeatCount="indefinite" path="M0 0 A 423 335 0 0 0 835.5844 -104.811 A 423 335 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#A7F3D0" stroke-width="1.4"/><circle r="17" fill="#A7F3D0" opacity=".13"/>
+  <text y="4.5" fill="#A7F3D0" font-size="13" font-weight="750">CP</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">GitHub Copilot</text>
+</g>
+<g transform="translate(317.962 171.5128)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+  <animateMotion dur="104s" repeatCount="indefinite" path="M0 0 A 423 335 0 0 0 384.076 596.9744 A 423 335 0 0 0 0 0" calcMode="paced"/>
+  <circle r="21" fill="#0D1727" stroke="#93C5FD" stroke-width="1.4"/><circle r="17" fill="#93C5FD" opacity=".13"/>
+  <text y="4.5" fill="#93C5FD" font-size="13" font-weight="750">AG</text>
+  <text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13.5" font-weight="600">Antigravity</text>
+</g>
+</svg>
