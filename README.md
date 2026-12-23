@@ -46,13 +46,13 @@ I'm a B.E. Computer Science and Design student at Kongu Engineering College, int
 | Programming Using C++ | Infosys Springboard |
 | Exploratory Data Analysis | NASSCOM |
 
-[View certificates and credentials on my portfolio ↗](https://sakthivel-v-portfolio.vercel.app/)
+[View certificates and credentials on my portfolio ↗](https://sakthi-v-portfolio.vercel.app/)
 
 ## Featured projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [Personal Portfolio](https://github.com/sakthivel5126/Portfolio) · [Live ↗](https://sakthivel-v-portfolio.vercel.app/) | A responsive developer portfolio showcasing projects, skills and credentials. | React, Tailwind CSS |
+| [Personal Portfolio](https://github.com/sakthivel5126/Portfolio) · [Live ↗](https://sakthi-v-portfolio.vercel.app/) | A responsive developer portfolio showcasing projects, skills and credentials. | React, Tailwind CSS |
 | [Rainwater Advisory System](https://github.com/sakthivel5126/Rainwater-advisory-system-) | Rainwater harvesting recommendations and IoT-based water tank monitoring. | JavaScript, ML, ESP32 |
 | [DirectMarket](https://github.com/sakthivel5126/DirectMarketApp) | Desktop prototype for farm-produce listings, price comparisons and customer orders. | Java Swing, MySQL |
 | [Salesforce Order Management](https://github.com/sakthivel5126/SalesForce_project) | Salesforce-driven agricultural order management solution. | Salesforce |
@@ -86,7 +86,7 @@ See my live contribution calendar below and follow my practice on [LeetCode](htt
 
 <p align="center"><strong>Let's build useful software.</strong></p>
 <p align="center">
-  <a href="https://sakthivel-v-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-171717?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://sakthi-v-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-171717?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sakthivel5126/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/Sakthivel_5/"><img src="https://img.shields.io/badge/LeetCode-222222?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
 </p>
