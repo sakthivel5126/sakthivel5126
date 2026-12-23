@@ -1,4 +1,4 @@
-<img src="./hero.svg" width="100%" alt="Sakthivel V — aspiring full stack developer, B.E. Computer Science and Design, Kongu Engineering College" />
+<img src="https://raw.githubusercontent.com/sakthivel5126/sakthivel5126/75874b7b4ccecc3cdae30db71d3f4659fd5213b0/hero.svg" width="100%" alt="Sakthivel V — aspiring full stack developer, B.E. Computer Science and Design, Kongu Engineering College" />
 <p align="center"><a href="#about-me">About</a> · <a href="#tech-stack">Stack</a> · <a href="#credentials">Credentials</a> · <a href="#featured-projects">Projects</a> · <a href="#build-log">Build log</a> · <a href="#workflow">Workflow</a> · <a href="#coding-activity">Activity</a> · <a href="#connect">Connect</a></p>
 
 ## About me
