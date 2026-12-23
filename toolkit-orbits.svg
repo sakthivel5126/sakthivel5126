@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="686" viewBox="0 0 900 686" role="img" aria-labelledby="title description">
+<title id="title">My technology universe</title>
+<desc id="description">Animated orbital diagram featuring programming languages, web and backend frameworks, databases and developer tools around a full-stack development core.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101D32"/><stop offset=".58" stop-color="#0A101C"/><stop offset="1" stop-color="#181126"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#38BDF8" stop-opacity=".19"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="orbit" x1="0" y1=".2" x2="1" y2=".8"><stop stop-color="#38BDF8" stop-opacity=".75"/><stop offset=".5" stop-color="#8294CE" stop-opacity=".5"/><stop offset="1" stop-color="#A78BFA" stop-opacity=".8"/></linearGradient>
+  <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#7344C5"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#97B3DF" opacity=".08"/></pattern>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect x="1" y="1" width="898" height="684" rx="25" fill="url(#bg)" stroke="#52638D" stroke-width="2"/>
+<rect x="2" y="2" width="896" height="682" rx="24" fill="url(#dots)"/>
+<ellipse cx="450" cy="350" rx="350" ry="250" fill="url(#glow)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="33" y="48" fill="#95B5FF" font-family="monospace" font-size="13" letter-spacing="2">TECHNOLOGY STACK</text>
+  <text x="32" y="89" fill="#F8FAFC" font-size="31" font-weight="700">My technology universe</text>
+  <text x="867" y="49" text-anchor="end" fill="#AEBBCB" font-family="monospace" font-size="13">17 SKILLS · 3 ORBITS</text>
+  <text x="867" y="86" text-anchor="end" fill="#9DAFC8" font-size="14">Languages · Web · Data &amp; tools</text>
+</g>
+<g fill="none" stroke="url(#orbit)" stroke-width="1.5">
+  <ellipse cx="450" cy="352" rx="373" ry="223"/>
+  <ellipse cx="450" cy="352" rx="273" ry="151"/>
+  <ellipse cx="450" cy="352" rx="166" ry="82"/>
+</g>
+<g transform="translate(450 352)" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+  <circle r="57" fill="#4E5BEE" opacity=".3" filter="url(#shadow)"/>
+  <circle r="48" fill="url(#core)" stroke="#BDCBFF" stroke-width="1.6"/>
+  <circle r="53" fill="none" stroke="#A29CFF" stroke-width="1" opacity=".45" stroke-dasharray="3 5"/>
+  <text y="-4" fill="#FFFFFF" font-size="17" font-weight="750">FULL</text>
+  <text y="15" fill="#FFFFFF" font-size="17" font-weight="750">STACK</text>
+  <text y="30" fill="#DCEBFF" font-family="monospace" font-size="9" letter-spacing="2">CORE</text>
+</g>
+<g transform="translate(450 270)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="42s" repeatCount="indefinite" path="M0 0 A 166 82 0 0 1 -0 164 A 166 82 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#FBBF24" stroke-width="1.4"/><circle r="17" fill="#FBBF24" opacity=".13"/>
+<text y="4.5" fill="#FBBF24" font-size="13" font-weight="750">J</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">Java</text></g>
+<g transform="translate(616 352)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="42s" repeatCount="indefinite" path="M0 0 A 166 82 0 0 1 -332 -0 A 166 82 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#60A5FA" stroke-width="1.4"/><circle r="17" fill="#60A5FA" opacity=".13"/>
+<text y="4.5" fill="#60A5FA" font-size="13" font-weight="750">Py</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">Python</text></g>
+<g transform="translate(450 434)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="42s" repeatCount="indefinite" path="M0 0 A 166 82 0 0 1 -0 -164 A 166 82 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#FDE047" stroke-width="1.4"/><circle r="17" fill="#FDE047" opacity=".13"/>
+<text y="4.5" fill="#FDE047" font-size="13" font-weight="750">JS</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">JavaScript</text></g>
+<g transform="translate(284 352)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="42s" repeatCount="indefinite" path="M0 0 A 166 82 0 0 1 332 -0 A 166 82 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#93C5FD" stroke-width="1.4"/><circle r="17" fill="#93C5FD" opacity=".13"/>
+<text y="4.5" fill="#93C5FD" font-size="13" font-weight="750">C</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">C</text></g>
+<g transform="translate(618.08 233.01)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 273 151 0 0 0 -336.15 237.98 A 273 151 0 0 0 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#67E8F9" stroke-width="1.4"/><circle r="17" fill="#67E8F9" opacity=".13"/>
+<text y="4.5" fill="#67E8F9" font-size="13" font-weight="750">⚛</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">React</text></g>
+<g transform="translate(706.54 403.65)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 273 151 0 0 0 -513.07 -103.29 A 273 151 0 0 0 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#86EFAC" stroke-width="1.4"/><circle r="17" fill="#86EFAC" opacity=".13"/>
+<text y="4.5" fill="#86EFAC" font-size="13" font-weight="750">N</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">Node.js</text></g>
+<g transform="translate(440.47 502.91)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 273 151 0 0 0 19.06 -301.82 A 273 151 0 0 0 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#E2E8F0" stroke-width="1.4"/><circle r="17" fill="#E2E8F0" opacity=".13"/>
+<text y="4.5" fill="#E2E8F0" font-size="13" font-weight="750">EX</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">Express</text></g>
+<g transform="translate(187.58 393.62)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 273 151 0 0 0 524.85 -83.24 A 273 151 0 0 0 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#7DD3FC" stroke-width="1.4"/><circle r="17" fill="#7DD3FC" opacity=".13"/>
+<text y="4.5" fill="#7DD3FC" font-size="13" font-weight="750">SF</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">Salesforce</text></g>
+<g transform="translate(297.34 226.82)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="62s" repeatCount="indefinite" path="M0 0 A 273 151 0 0 0 305.32 250.37 A 273 151 0 0 0 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#C4B5FD" stroke-width="1.4"/><circle r="17" fill="#C4B5FD" opacity=".13"/>
+<text y="4.5" fill="#C4B5FD" font-size="13" font-weight="750">{ }</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">REST APIs</text></g>
+<g transform="translate(450 129)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 373 223 0 0 1 -0 446 A 373 223 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#FBBF24" stroke-width="1.4"/><circle r="17" fill="#FBBF24" opacity=".13"/>
+<text y="4.5" fill="#FBBF24" font-size="13" font-weight="750">SQL</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">MySQL</text></g>
+<g transform="translate(713.75 194.32)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 373 223 0 0 1 -527.5 315.37 A 373 223 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#93C5FD" stroke-width="1.4"/><circle r="17" fill="#93C5FD" opacity=".13"/>
+<text y="4.5" fill="#93C5FD" font-size="13" font-weight="750">PG</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">PostgreSQL</text></g>
+<g transform="translate(823 352)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 373 223 0 0 1 -746 -0 A 373 223 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#86EFAC" stroke-width="1.4"/><circle r="17" fill="#86EFAC" opacity=".13"/>
+<text y="4.5" fill="#86EFAC" font-size="13" font-weight="750">M</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">MongoDB</text></g>
+<g transform="translate(713.75 509.68)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 373 223 0 0 1 -527.5 -315.37 A 373 223 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#FB923C" stroke-width="1.4"/><circle r="17" fill="#FB923C" opacity=".13"/>
+<text y="4.5" fill="#FB923C" font-size="13" font-weight="750">Git</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">Git</text></g>
+<g transform="translate(450 575)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 373 223 0 0 1 -0 -446 A 373 223 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#E2E8F0" stroke-width="1.4"/><circle r="17" fill="#E2E8F0" opacity=".13"/>
+<text y="4.5" fill="#E2E8F0" font-size="13" font-weight="750">GH</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">GitHub</text></g>
+<g transform="translate(186.25 509.68)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 373 223 0 0 1 527.5 -315.37 A 373 223 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#7DD3FC" stroke-width="1.4"/><circle r="17" fill="#7DD3FC" opacity=".13"/>
+<text y="4.5" fill="#7DD3FC" font-size="13" font-weight="750">VS</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">VS Code</text></g>
+<g transform="translate(77 352)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 373 223 0 0 1 746 -0 A 373 223 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#F0ABFC" stroke-width="1.4"/><circle r="17" fill="#F0ABFC" opacity=".13"/>
+<text y="4.5" fill="#F0ABFC" font-size="13" font-weight="750">F</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">Figma</text></g>
+<g transform="translate(186.25 194.32)" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<animateMotion dur="82s" repeatCount="indefinite" path="M0 0 A 373 223 0 0 1 527.5 315.37 A 373 223 0 0 1 0 0" calcMode="paced"/>
+<circle r="21" fill="#0D1727" stroke="#FDA4AF" stroke-width="1.4"/><circle r="17" fill="#FDA4AF" opacity=".13"/>
+<text y="4.5" fill="#FDA4AF" font-size="10" font-weight="750">&lt;/&gt;</text>
+<text y="37" fill="#EEF2FF" stroke="#0A101C" stroke-width="3" paint-order="stroke" font-size="13" font-weight="600">HTML / CSS</text></g>
+<path d="M32 628H868" stroke="#36415F" stroke-width="1"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="33" y="655" fill="#C7D2FE" font-size="13" font-weight="600">ALSO BUILDING WITH</text><text x="867" y="655" text-anchor="end" fill="#DCE5F8" font-size="14">Tailwind · Bootstrap · Codex · Claude Code · Cursor</text></g>
+</svg>
