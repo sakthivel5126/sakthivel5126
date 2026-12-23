@@ -1,9 +1,9 @@
-<img src="https://raw.githubusercontent.com/sakthivel5126/sakthivel5126/75874b7b4ccecc3cdae30db71d3f4659fd5213b0/hero.svg" width="100%" alt="Sakthivel V — aspiring full stack developer, B.E. Computer Science and Design, Kongu Engineering College" />
-<p align="center"><a href="#about-me">About</a> · <a href="#tech-stack">Stack</a> · <a href="#credentials">Credentials</a> · <a href="#featured-projects">Projects</a> · <a href="#build-log">Build log</a> · <a href="#workflow">Workflow</a> · <a href="#coding-activity">Activity</a> · <a href="#connect">Connect</a></p>
+<img src="https://raw.githubusercontent.com/sakthivel5126/sakthivel5126/4c0a0d8ae01467ea25e173a2603df0f755434e0b/hero-software.svg" width="100%" alt="Sakthivel V — aspiring software developer, B.E. Computer Science and Engineering, Kongu Engineering College" />
+<p align="center"><a href="#about-me">About</a> · <a href="#tech-stack">Stack</a> · <a href="#featured-projects">Projects</a> · <a href="#build-log">Build log</a> · <a href="#workflow">Workflow</a> · <a href="#coding-activity">Activity</a> · <a href="#connect">Connect</a></p>
 
 ## About me
 
-I'm a B.E. Computer Science and Design student at Kongu Engineering College, interested in developing accessible, useful software and designing thoughtful user experiences.
+I'm a B.E. Computer Science and Engineering student at Kongu Engineering College, interested in developing accessible, useful software and designing thoughtful user experiences.
 
 - **Building:** Full-stack web applications, Java applications, and Salesforce solutions.
 - **Practicing:** Data structures and algorithms in Java and Python, SQL, and core computer science.
@@ -13,15 +13,14 @@ I'm a B.E. Computer Science and Design student at Kongu Engineering College, int
 <details>
 <summary><strong>Quick facts</strong> — education and focus</summary>
 
-- B.E. Computer Science and Design, Kongu Engineering College, 2024–2028
-- Salesforce Certified Platform Developer
-- Aspiring software and full-stack developer
+- B.E. Computer Science and Engineering, Kongu Engineering College, 2024–2028
+- Aspiring Software Developer
 - Java, Python, MERN stack, SQL and Salesforce
 </details>
 
 ## Tech stack
 
-<img src="./toolkit.svg" width="100%" alt="Developer toolkit: Java, Python, C, JavaScript, React, HTML, CSS, Tailwind, Node.js, Express, MongoDB, MySQL, Salesforce, Git, GitHub, Figma and AI coding tools" />
+<img src="https://raw.githubusercontent.com/sakthivel5126/sakthivel5126/4c0a0d8ae01467ea25e173a2603df0f755434e0b/toolkit-orbits.svg" width="100%" alt="Animated technology orbits: Java, Python, C, JavaScript, React, HTML, CSS, Tailwind, Node.js, Express, MongoDB, MySQL, Salesforce, Git, GitHub, Figma and AI coding tools" />
 
 <details><summary>See technology badges</summary>
 
@@ -35,24 +34,11 @@ I'm a B.E. Computer Science and Design student at Kongu Engineering College, int
 
 </details>
 
-## Credentials
-
-| Credential | Issuer |
-| :--- | :--- |
-| Salesforce Certified Platform Developer | Salesforce |
-| Artificial Intelligence Fundamentals | IBM SkillsBuild |
-| Human Computer Interaction | NPTEL |
-| Demystifying Networking | NPTEL |
-| Programming Using C++ | Infosys Springboard |
-| Exploratory Data Analysis | NASSCOM |
-
-[View certificates and credentials on my portfolio ↗](https://sakthi-v-portfolio.vercel.app/)
-
 ## Featured projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [Personal Portfolio](https://github.com/sakthivel5126/Portfolio) · [Live ↗](https://sakthi-v-portfolio.vercel.app/) | A responsive developer portfolio showcasing projects, skills and credentials. | React, Tailwind CSS |
+| [Personal Portfolio](https://github.com/sakthivel5126/Portfolio) · [Live ↗](https://sakthi-v-portfolio.vercel.app/) | A responsive developer portfolio showcasing projects and skills. | React, Tailwind CSS |
 | [Rainwater Advisory System](https://github.com/sakthivel5126/Rainwater-advisory-system-) | Rainwater harvesting recommendations and IoT-based water tank monitoring. | JavaScript, ML, ESP32 |
 | [DirectMarket](https://github.com/sakthivel5126/DirectMarketApp) | Desktop prototype for farm-produce listings, price comparisons and customer orders. | Java Swing, MySQL |
 | [Salesforce Order Management](https://github.com/sakthivel5126/SalesForce_project) | Salesforce-driven agricultural order management solution. | Salesforce |
