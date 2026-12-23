@@ -20,7 +20,7 @@ I'm a B.E. Computer Science and Engineering student at Kongu Engineering College
 
 ## Tech stack
 
-<img src="https://raw.githubusercontent.com/sakthivel5126/sakthivel5126/4c0a0d8ae01467ea25e173a2603df0f755434e0b/toolkit-orbits.svg" width="100%" alt="Animated technology orbits: Java, Python, C, JavaScript, React, HTML, CSS, Tailwind, Node.js, Express, MongoDB, MySQL, Salesforce, Git, GitHub, Figma and AI coding tools" />
+<img src="https://raw.githubusercontent.com/sakthivel5126/sakthivel5126/4c0a0d8ae01467ea25e173a2603df0f755434e0b/toolkit-orbits.svg" width="100%" alt="Animated technology orbits: Java, Python, C, JavaScript, React, HTML, CSS, Tailwind, Node.js, Express, MongoDB, MySQL, Salesforce, Git, GitHub, Figma , cursor , codex , Antigravity , Copilot , ClaudeCode" />
 
 <details><summary>See technology badges</summary>
 
